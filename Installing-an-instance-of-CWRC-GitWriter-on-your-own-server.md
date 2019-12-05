@@ -1,4 +1,4 @@
-This tutorial guides you through the basic steps to have the default configuration of CWRC-GitWriter installed on your own server. If you want to create a new version of the CWRC-Writer that is configured to work with your own document repository, or you want to customize it in any shape or form, please consider looking at the GitHub repo.
+This tutorial guides you through the basic steps to have the default configuration of CWRC-GitWriter installed on your own server. If you want to create a new version of the CWRC-Writer that is configured to work with your own document repository, or you want to customize it in any shape or form, please consider looking at the [CWRC-GitWriter](https://github.com/cwrc/CWRC-GitWriter) GitHub repo.
 
 This tutorial assumes a user with minimum knowledge of Javascript, Node.JS & NPM, and Unix / Linux. The steps described here were done using a remote server on Digital Ocean with Ubuntu 19.10 installed. The same instructions may work in different operating systems with minor changes.
 
